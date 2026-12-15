@@ -1,8 +1,13 @@
 #include<iostream>
 using namespace std;
 
+//ไม่ต้องเติม function main()
+
 char before(char x){
-	//Write your function definition here
+    if (x > 'Z' || x < 'A')return '0';
+    else {
+        return char('A' + (x - 'A' + 26 - 1)%26);
+    }
 }
 
 int main(){
